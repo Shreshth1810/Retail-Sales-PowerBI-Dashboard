@@ -1,9 +1,8 @@
 # Retail-Sales-PowerBI-Dashboard
 An interactive Power BI dashboard that visualizes retail sales data with insights on revenue, top products, regional sales, and trends. Designed for quick analysis and decision-making, this project showcases how data can drive strategy in a retail business.
 
-![image](https://github.com/user-attachments/assets/51b944e3-cc6e-418e-8623-5236ae6919c0)
+![image](https://github.com/user-attachments/assets/1087b3a7-00ed-4a19-9f95-cfea5ef39824)
 
-Power BI Sales Data Analysis
 
 Project Overview
 This project focuses on analyzing sales data using Power BI, leveraging Power Query for data cleaning and transformation. The final report includes interactive visualizations, slicers, filters, and custom DAX measures to gain insights into sales trends, customer behavior, and product performance.
